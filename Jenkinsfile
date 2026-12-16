@@ -54,6 +54,14 @@ pipeline {
                  sh 'podman build -t .'
             }
         }
+
+            stage('Build') {
+            steps {
+                echo "Building container image for commit ${env.COMMIT_ID}..."
+                // Fixed: Added a tag name 'fsilib:latest'
+                sh 'podman build -t fsilib:latest .' 
+            }
+        }
     }
     
     post {
