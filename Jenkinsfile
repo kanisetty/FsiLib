@@ -21,8 +21,7 @@ pipeline {
             silentResponse: false,
             
             // Optional: Filter to only trigger on specific conditions (e.g., only 'main' branch)
-            regexpFilterText: '$BRANCH_NAME',
-            regexpFilterExpression: 'refs/heads/master'
+
         )
     }
 
