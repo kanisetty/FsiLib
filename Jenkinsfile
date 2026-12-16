@@ -22,7 +22,7 @@ pipeline {
             
             // Optional: Filter to only trigger on specific conditions (e.g., only 'main' branch)
             regexpFilterText: '$BRANCH_NAME',
-            regexpFilterExpression: 'refs/heads/main'
+            regexpFilterExpression: 'refs/heads/master'
         )
     }
 
