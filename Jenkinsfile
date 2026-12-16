@@ -58,7 +58,7 @@ pipeline {
     
     post {
         success {
-            echo "Pipeline completed successfully! Just like a perfect T20 chase!"
+            echo "Pipeline completed successfully! Just like a perfect T20 chase! Thank You"
         }
         failure {
             echo "Pipeline failed. Time to review the playbook."
