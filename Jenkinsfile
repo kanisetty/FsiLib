@@ -52,7 +52,6 @@ pipeline {
             steps {
                 echo "Running tests..."
                 // sh 'mvn test'
-                podman build -t .
             }
         }
     }
