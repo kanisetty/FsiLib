@@ -42,7 +42,7 @@ pipeline {
         
         stage('Build') {
             steps {
-                echo "Running build steps for commit ${env.COMMIT_ID}..."
+                echo "Running build steps for commit ${env.COMMIT_ID}... "
                 // Add your build commands here (e.g., sh 'mvn clean install')
                 sh 'echo "Building the application..."'
             }
